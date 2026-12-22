@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Old backup archives (may contain outdated configuration)
+Emergency Backup/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated index data
+indexdir/
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
